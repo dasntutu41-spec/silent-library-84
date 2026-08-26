@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse Silent Library's extensive book collection. Search by title, author, or genre and check availability.">
+    <title>Silent Library | Books Collection</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">SL</div>
+                <div class="logo-text">Silent <span>Library</span></div>
+            </a>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span>☰</span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="books.html" class="active">Books</a></li>
+                <li><a href="borrowers.html">Borrowers</a></li>
+                <li><a href="events.html">Events & Promotions</a></li>
+                <li><a href="sitemap.html">Sitemap</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <h1>Books Collection</h1>
+                <p>Explore our diverse catalog of over 50,000 books</p>
+            </div>
+        </section>
+
+        <!-- Search Section -->
+        <section class="search-section">
+            <div class="container">
+                <div class="search-container">
+                    <input type="text" id="bookSearch" class="search-input" placeholder="Search by title, author, or genre...">
+                </div>
+            </div>
+        </section>
+
+        <!-- Books Grid -->
+        <section class="section">
+            <div class="container">
+                <div class="books-grid" id="booksGrid">
+                    <!-- Book 1 -->
+                    <div class="book-card">
+                        <div class="book-cover">📖</div>
+                        <div class="book-info">
+                            <div class="book-title">The Great Gatsby</div>
+                            <div class="book-author">F. Scott Fitzgerald</div>
+                            <span class="book-genre">Classic Fiction</span>
+                            <div class="book-status status-available">Available</div>
+                        </div>
+                    </div>
+                    <!-- Book 2 -->
+                    <div class="book-card">
+                        <div class="book-cover">📕</div>
+                        <div class="book-info">
+                            <div class="book-title">To Kill a Mockingbird</div>
+                            <div class="book-author">Harper Lee</div>
+                            <span class="book-genre">Classic Fiction</span>
+                            <div class="book-status status-borrowed">Currently Borrowed</div>
+                        </div>
+                    </div>
+                    <!-- Book 3 -->
+                    <div class="book-card">
+                        <div class="book-cover">📗</div>
+                        <div class="book-info">
+                            <div class="book-title">Clean Code</div>
+                            <div class="book-author">Robert C. Martin</div>
+                            <span class="book-genre">Technology</span>
+                            <div class="book-status status-available">Available</div>
+                        </div>
+                    </div>
+                    <!-- Book 4 -->
+                    <div class="book-card">
+                        <div class="book-cover">📘</div>
+                        <div class="book-info">
+                            <div class="book-title">Sapiens</div>
+                            <div class="book-author">Yuval Noah Harari</div>
+                            <span class="book-genre">History</span>
+                            <div class="book-status status-available">Available</div>
+                        </div>
+                    </div>
+                    <!-- Book 5 -->
+                    <div class="book-card">
+                        <div class="book-cover">📙</div>
+                        <div class="book-info">
+                            <div class="book-title">The Silent Patient</div>
+                            <div class="book-author">Alex Michaelides</div>
+                            <span class="book-genre">Thriller</span>
+                            <div class="book-status status-borrowed">Currently Borrowed</div>
+                        </div>
+                    </div>
+                    <!-- Book 6 -->
+                    <div class="book-card">
+                        <div class="book-cover">📚</div>
+                        <div class="book-info">
+                            <div class="book-title">Atomic Habits</div>
+                            <div class="book-author">James Clear</div>
+                            <span class="book-genre">Self-Help</span>
+                            <div class="book-status status-available">Available</div>
+                        </div>
+                    </div>
+                    <!-- Book 7 -->
+                    <div class="book-card">
+                        <div class="book-cover">📖</div>
+                        <div class="book-info">
+                            <div class="book-title">Educated</div>
+                            <div class="book-author">Tara Westover</div>
+                            <span class="book-genre">Memoir</span>
+                            <div class="book-status status-available">Available</div>
+                        </div>
+                    </div>
+                    <!-- Book 8 -->
+                    <div class="book-card">
+                        <div class="book-cover">📕</div>
+                        <div class="book-info">
+                            <div class="book-title">The Alchemist</div>
+                            <div class="book-author">Paulo Coelho</div>
+                            <span class="book-genre">Fiction</span>
+                            <div class="book-status status-borrowed">Currently Borrowed</div>
+                        </div>
+                    </div>
+                    <!-- No Results Message -->
+                    <div class="no-results" id="noResults" style="display: none;">
+                        <p>No books found matching your search. Try different keywords.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <div class="logo-icon">SL</div>
+                        <div class="logo-text">Silent <span>Library</span></div>
+                    </a>
+                    <p>Where knowledge meets tranquility. Your trusted partner in lifelong learning and community engagement since 1985.</p>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="books.html">Browse Books</a></li>
+                        <li><a href="events.html">Events & Promotions</a></li>
+                        <li><a href="sitemap.html">Sitemap</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="contact.html">FAQ</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li>123 Library Lane</li>
+                        <li>Singapore 123456</li>
+                        <li>info@silentlibrary.sg</li>
+                        <li>+65 6123 4567</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Silent Library. All rights reserved. | Pixel Elites Inc.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="View Silent Library member borrowing records and status.">
+    <title>Silent Library | Borrowers Records</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">SL</div>
+                <div class="logo-text">Silent <span>Library</span></div>
+            </a>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span>☰</span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="books.html">Books</a></li>
+                <li><a href="borrowers.html" class="active">Borrowers</a></li>
+                <li><a href="events.html">Events & Promotions</a></li>
+                <li><a href="sitemap.html">Sitemap</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <h1>Borrowers Records</h1>
+                <p>Member borrowing history and current status</p>
+            </div>
+        </section>
+
+        <!-- Borrowers Table -->
+        <section class="section">
+            <div class="container">
+                <div class="table-container">
+                    <table class="borrowers-table">
+                        <thead>
+                            <tr>
+                                <th>Borrower ID</th>
+                                <th>Full Name</th>
+                                <th>Book Borrowed</th>
+                                <th>Borrow Date</th>
+                                <th>Due Date</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="borrower-id">BR-001</td>
+                                <td>Amanda Chen</td>
+                                <td>The Great Gatsby</td>
+                                <td>01 Aug 2026</td>
+                                <td>15 Aug 2026</td>
+                                <td><span class="status-badge status-active">Active</span></td>
+                            </tr>
+                            <tr>
+                                <td class="borrower-id">BR-002</td>
+                                <td>Benjamin Lee</td>
+                                <td>Clean Code</td>
+                                <td>05 Aug 2026</td>
+                                <td>19 Aug 2026</td>
+                                <td><span class="status-badge status-active">Active</span></td>
+                            </tr>
+                            <tr>
+                                <td class="borrower-id">BR-003</td>
+                                <td>Chloe Tan</td>
+                                <td>Sapiens</td>
+                                <td>10 Aug 2026</td>
+                                <td>24 Aug 2026</td>
+                                <td><span class="status-badge status-due-soon">Due Soon</span></td>
+                            </tr>
+                            <tr>
+                                <td class="borrower-id">BR-004</td>
+                                <td>David Koh</td>
+                                <td>Atomic Habits</td>
+                                <td>25 Jul 2026</td>
+                                <td>08 Aug 2026</td>
+                                <td><span class="status-badge status-overdue">Overdue</span></td>
+                            </tr>
+                            <tr>
+                                <td class="borrower-id">BR-005</td>
+                                <td>Emily Wong</td>
+                                <td>Educated</td>
+                                <td>03 Aug 2026</td>
+                                <td>17 Aug 2026</td>
+                                <td><span class="status-badge status-active">Active</span></td>
+                            </tr>
+                            <tr>
+                                <td class="borrower-id">BR-006</td>
+                                <td>Felix Ng</td>
+                                <td>To Kill a Mockingbird</td>
+                                <td>20 Jul 2026</td>
+                                <td>03 Aug 2026</td>
+                                <td><span class="status-badge status-overdue">Overdue</span></td>
+                            </tr>
+                            <tr>
+                                <td class="borrower-id">BR-007</td>
+                                <td>Grace Lim</td>
+                                <td>The Silent Patient</td>
+                                <td>12 Aug 2026</td>
+                                <td>26 Aug 2026</td>
+                                <td><span class="status-badge status-due-soon">Due Soon</span></td>
+                            </tr>
+                            <tr>
+                                <td class="borrower-id">BR-008</td>
+                                <td>Henry Yeo</td>
+                                <td>The Alchemist</td>
+                                <td>08 Aug 2026</td>
+                                <td>22 Aug 2026</td>
+                                <td><span class="status-badge status-active">Active</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Legend -->
+        <section class="section" style="padding-top: 0;">
+            <div class="container">
+                <div class="contact-info-card" style="max-width: 600px; margin: 0 auto;">
+                    <h3>Status Legend</h3>
+                    <div style="display: flex; flex-direction: column; gap: 0.75rem;">
+                        <div style="display: flex; align-items: center; gap: 0.75rem;">
+                            <span class="status-badge status-active">Active</span>
+                            <span style="color: var(--text-medium); font-size: 0.9rem;">Book is currently borrowed and within the due period</span>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 0.75rem;">
+                            <span class="status-badge status-due-soon">Due Soon</span>
+                            <span style="color: var(--text-medium); font-size: 0.9rem;">Book is due for return within the next 3 days</span>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 0.75rem;">
+                            <span class="status-badge status-overdue">Overdue</span>
+                            <span style="color: var(--text-medium); font-size: 0.9rem;">Book has passed its due date and needs immediate return</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <div class="logo-icon">SL</div>
+                        <div class="logo-text">Silent <span>Library</span></div>
+                    </a>
+                    <p>Where knowledge meets tranquility. Your trusted partner in lifelong learning and community engagement since 1985.</p>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="books.html">Browse Books</a></li>
+                        <li><a href="events.html">Events & Promotions</a></li>
+                        <li><a href="sitemap.html">Sitemap</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="contact.html">FAQ</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li>123 Library Lane</li>
+                        <li>Singapore 123456</li>
+                        <li>info@silentlibrary.sg</li>
+                        <li>+65 6123 4567</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Silent Library. All rights reserved. | Pixel Elites Inc.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
